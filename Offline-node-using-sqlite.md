@@ -1,6 +1,6 @@
 ## Setup on IOS
 
-1. Add pod in project '\ios\'
+1. Add pod in project `\ios\`
 
 `pod init`
 
