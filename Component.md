@@ -1,6 +1,7 @@
 # Passing component to prop
 
-## component
+```jsx
+// component
 
 const Cart = (props) => {
   return (
@@ -10,9 +11,11 @@ const Cart = (props) => {
     );
 }
 
-## using component
+// using component
 import Cart from '<PathFile>';
 <Card>
   <Text>{data}</Text>
 </Card>
+
+```
 
