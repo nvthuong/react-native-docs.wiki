@@ -51,5 +51,6 @@ Visit [http://facebook.github.io/react-native/docs/signed-apk-android.html](http
 Referent from: [https://github.com/shyjal/reactnative-android-production](https://github.com/shyjal/reactnative-android-production)
 
 #IOS
-terminal: 
+
+## terminal: 
 `react-native bundle --entry-file index.js --platform ios --dev false --bundle-output ios/main.jsbundle --assets-dest ios`
