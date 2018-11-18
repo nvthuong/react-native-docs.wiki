@@ -49,3 +49,7 @@ Install apk
 Visit [http://facebook.github.io/react-native/docs/signed-apk-android.html](http://facebook.github.io/react-native/docs/signed-apk-android.html) for more details on generating signed APK
 
 Referent from: [https://github.com/shyjal/reactnative-android-production](https://github.com/shyjal/reactnative-android-production)
+
+#IOS
+terminal: 
+`react-native bundle --entry-file index.js --platform ios --dev false --bundle-output ios/main.jsbundle --assets-dest ios`
