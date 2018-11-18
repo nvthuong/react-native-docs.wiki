@@ -50,6 +50,7 @@ Visit [http://facebook.github.io/react-native/docs/signed-apk-android.html](http
 
 Referent from: [https://github.com/shyjal/reactnative-android-production](https://github.com/shyjal/reactnative-android-production)
 
+
 #IOS
 
 ## terminal: 
