@@ -8,7 +8,7 @@ Start the react-native packager if not started
 
 Download the bundle to the asset folder:
 
-`$ curl "http://localhost:8081/index.android.bundle?platform=android" -o "android/app/src/main/assets/index.android.bundle"`
+`$ curl "http://localhost:8081/index.bundle?platform=android" -o "android/app/src/main/assets/index.bundle"`
 
 (Thanks: [https://github.com/facebook/react-native/issues/2743#issuecomment-140697340](https://github.com/facebook/react-native/issues/2743#issuecomment-140697340))
 
